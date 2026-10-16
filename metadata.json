@@ -1,0 +1,6 @@
+{
+  "name": "AutoFlow Dispatch",
+  "description": "Multi-platform automated message and social post scheduler with Android accessibility dispatch engine and secure administration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
